@@ -18,7 +18,7 @@ const isPublic =
       <div className="nav-brand">
         <img src={Logo} alt="Logo Formalyze" className="nav-logo" />
         <span>
-          Formalyze {companyName ? `| ${companyName}` : ""}
+          Xi Consulting formulaires {companyName ? `| ${companyName}` : ""}
         </span>
       </div>
 
